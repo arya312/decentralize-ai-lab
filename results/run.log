@@ -1,0 +1,110 @@
+{
+  "local_cpu": {
+    "dataset": "scikit-learn load_digits (UCI optical recognition, 8\u00d78 grayscale)",
+    "train_rows": 1347,
+    "test_rows": 450,
+    "accuracy": 0.9622222222222222,
+    "artifact_bytes": 5482,
+    "warm_ms": {
+      "n": 450,
+      "p50": 0.002177,
+      "p95": 0.0024043999999999997
+    },
+    "reload_ms": {
+      "n": 100,
+      "p50": 0.27408849999999996,
+      "p95": 0.6803613499999996
+    },
+    "scope": "Measured local CPU; reload includes local archive read/deserialization but not process, container, or GPU startup."
+  },
+  "simulated_policies": [
+    {
+      "policy": "always",
+      "requests": 1333,
+      "starts": 1,
+      "active_s": 3600.0,
+      "billed_s": 3600,
+      "cost_usd": 0.6,
+      "p50_s": 0.11999999999989086,
+      "p95_s": 0.2270077999999784,
+      "slo_miss_percent": 1.0502625656414104
+    },
+    {
+      "policy": "per_request",
+      "requests": 1333,
+      "starts": 168,
+      "active_s": 831.96,
+      "billed_s": 930,
+      "cost_usd": 0.155,
+      "p50_s": 2.594106999998985,
+      "p95_s": 4.1200000000000045,
+      "slo_miss_percent": 83.72093023255815
+    },
+    {
+      "policy": "fixed",
+      "requests": 1333,
+      "starts": 31,
+      "active_s": 2040.12226,
+      "billed_s": 2060,
+      "cost_usd": 0.34333333,
+      "p50_s": 0.11999999999989086,
+      "p95_s": 2.8492605999993375,
+      "slo_miss_percent": 7.276819204801201
+    },
+    {
+      "policy": "adaptive",
+      "requests": 1333,
+      "starts": 24,
+      "active_s": 2247.386969,
+      "billed_s": 2259,
+      "cost_usd": 0.3765,
+      "p50_s": 0.11999999999989086,
+      "p95_s": 0.41436599999970725,
+      "slo_miss_percent": 4.801200300075019
+    }
+  ],
+  "regulatory": {
+    "as_of_correct": 48,
+    "latest_correct": 16,
+    "total": 48,
+    "tamper_detected": 24,
+    "tamper_trials": 24
+  },
+  "wearable": {
+    "raw": {
+      "accuracy": 1.0,
+      "rows": 300,
+      "mean_payload_bytes": 782.9666666666667,
+      "total_payload_bytes": 234890,
+      "dimensions": 120,
+      "confusion": [
+        [
+          147,
+          0
+        ],
+        [
+          0,
+          153
+        ]
+      ]
+    },
+    "edge": {
+      "accuracy": 1.0,
+      "rows": 300,
+      "mean_payload_bytes": 51.63,
+      "total_payload_bytes": 15489,
+      "dimensions": 6,
+      "confusion": [
+        [
+          147,
+          0
+        ],
+        [
+          0,
+          153
+        ]
+      ]
+    }
+  },
+  "payload_reduction_percent": 93.40584954659627
+}
