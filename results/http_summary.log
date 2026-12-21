@@ -1,0 +1,24 @@
+{
+  "process_ready_ms": {
+    "n": 5,
+    "p50": 1702.878968,
+    "p95": 1925.7680454000001,
+    "mean": 1734.1398078
+  },
+  "loopback_http_ms": {
+    "n": 500,
+    "p50": 1.1699155,
+    "p95": 2.171468999999996,
+    "mean": 1.339508846
+  },
+  "in_process_compute_ms": {
+    "n": 500,
+    "p50": 0.040426000000000004,
+    "p95": 0.12705719999999987,
+    "mean": 0.059418258
+  },
+  "requests": 500,
+  "correct": 481,
+  "repeated_examples": 50,
+  "status": "500/500 HTTP requests returned successfully"
+}

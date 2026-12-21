@@ -38,3 +38,13 @@ Dataset reference: https://scikit-learn.org/stable/modules/generated/sklearn.dat
 
 Contest information: https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced
 
+
+## Extension experiments (local, 22 December 2026)
+
+The first snapshot above remains unchanged. New, separately recorded evidence:
+
+- **Real loopback inference service.** Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python http_benchmark.py`. Launch five independent CPU processes, measure from process launch to socket/model readiness, and execute 100 HTTP requests each. In this run, startup-to-readiness p50 was 1,703 ms and p95 1,926 ms (five trials), while loopback HTTP p50 was 1.170 ms and p95 2.171 ms (500 successful requests). 481/500 predictions were correct; 50 of these requests repeat examples, so this is not a new independent accuracy estimate. Results: `results/http_benchmark.json`. This is a real local HTTP benchmark, not a GPU, container, network-provider, or billing benchmark.
+- **CLA manifest package.** `python -m lab.anchor prepare` creates canonical fictional record bytes and a separate manifest; the expected SHA-256 is recorded in `results/cla-anchor-digest.txt`. Verify with `python -m lab.anchor verify --expected-sha256 <independently-trusted-digest>`. Twenty-four records verified in the local run. Arweave upload/transaction and independent remote retrieval remain pending.
+- **Nuef robustness check.** `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m lab.wearable_stress` stresses only held-out synthetic groups. At 15% random sample dropout and +0.15 synthetic motion offset, the raw and summary classifiers scored 56.67% and 86.67% on 300 accepted windows. At 35% dropout and +0.30 offset, 223/300 windows were rejected by a 70% observed-samples threshold; both classifiers scored about 50.65% on the remaining 77 windows. This exposes distribution-shift fragility; it is not medical performance evidence. `results/wearable_stress.json`.
+
+All 11 Python tests passed in the extension run. The initial live dashboard shows the original snapshot; additional evidence is available in the repository. See `docs/nosana-experiment.md` for the bounded next-stage plan. Live demo: https://arya312.github.io/decentralize-ai-lab/demo/

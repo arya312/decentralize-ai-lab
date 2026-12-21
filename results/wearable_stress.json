@@ -1,0 +1,50 @@
+{
+  "scope": "Synthetic held-out activity modes, mean imputation, abstain when fewer than 70% of samples remain; not a clinical test. Stress scenarios chosen to demonstrate failure modes.",
+  "scenarios": [
+    {
+      "dropout_probability": 0,
+      "motion_offset": 0,
+      "coverage_threshold": 0.7,
+      "accepted": 300,
+      "abstained": 0,
+      "raw_accuracy_on_accepted": 1.0,
+      "edge_accuracy_on_accepted": 1.0
+    },
+    {
+      "dropout_probability": 0.15,
+      "motion_offset": 0,
+      "coverage_threshold": 0.7,
+      "accepted": 300,
+      "abstained": 0,
+      "raw_accuracy_on_accepted": 1.0,
+      "edge_accuracy_on_accepted": 1.0
+    },
+    {
+      "dropout_probability": 0.35,
+      "motion_offset": 0,
+      "coverage_threshold": 0.7,
+      "accepted": 74,
+      "abstained": 226,
+      "raw_accuracy_on_accepted": 1.0,
+      "edge_accuracy_on_accepted": 1.0
+    },
+    {
+      "dropout_probability": 0.15,
+      "motion_offset": 0.15,
+      "coverage_threshold": 0.7,
+      "accepted": 300,
+      "abstained": 0,
+      "raw_accuracy_on_accepted": 0.5666666666666667,
+      "edge_accuracy_on_accepted": 0.8666666666666667
+    },
+    {
+      "dropout_probability": 0.35,
+      "motion_offset": 0.3,
+      "coverage_threshold": 0.7,
+      "accepted": 77,
+      "abstained": 223,
+      "raw_accuracy_on_accepted": 0.5064935064935064,
+      "edge_accuracy_on_accepted": 0.5064935064935064
+    }
+  ]
+}
