@@ -1,0 +1,19 @@
+test_anchor (test_extensions.TestExtensions.test_anchor) ... ok
+test_http_validation (test_extensions.TestExtensions.test_http_validation) ... ok
+test_stress (test_extensions.TestExtensions.test_stress) ... ok
+test_cost (test_lab.TestIdleWise.test_cost) ... ok
+test_per_request (test_lab.TestIdleWise.test_per_request) ... ok
+test_policy (test_lab.TestIdleWise.test_policy) ... ok
+test_trace (test_lab.TestIdleWise.test_trace) ... ok
+test_as_of (test_lab.TestRegulatory.test_as_of) ... ok
+test_tamper (test_lab.TestRegulatory.test_tamper) ... ok
+test_aggregation (test_lab.TestWearable.test_aggregation) ... ok
+test_held_out (test_lab.TestWearable.test_held_out) ... ok
+test_regulatory_cases (test_repeated_evidence.TestRepeatedEvidence.test_regulatory_cases) ... ok
+test_repeated_stress (test_repeated_evidence.TestRepeatedEvidence.test_repeated_stress) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.756s
+
+OK
+manifest SHA-256: abb140bf31bef5717c516717a5b263f07ef37946ea230d9e64e25749c475fee1
