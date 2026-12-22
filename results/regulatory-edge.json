@@ -1,0 +1,104 @@
+{
+  "scope": "Ten handcrafted fictional cases; no legal validation, independent trust root, or remote anchoring.",
+  "passed": 10,
+  "total": 10,
+  "cases": [
+    {
+      "case": "before_first",
+      "expected": "no_eligible_version",
+      "expected_version": null,
+      "actual": {
+        "status": "no_eligible_version"
+      },
+      "passed": true
+    },
+    {
+      "case": "day_before_effective",
+      "expected": "selected",
+      "expected_version": 1,
+      "actual": {
+        "status": "selected",
+        "version": 1,
+        "sha256": "c660ec68276208358dae7f074f379fd63a08cdfd935b3ba22180d3031827f171"
+      },
+      "passed": true
+    },
+    {
+      "case": "effective_boundary",
+      "expected": "selected",
+      "expected_version": 2,
+      "actual": {
+        "status": "selected",
+        "version": 2,
+        "sha256": "c2a6d48b52e9d7d3ff9b069587e8b787f0af021d815a997610ed002d1dd4a2df"
+      },
+      "passed": true
+    },
+    {
+      "case": "historical_knowledge_cutoff",
+      "expected": "selected",
+      "expected_version": 1,
+      "actual": {
+        "status": "selected",
+        "version": 1,
+        "sha256": "c660ec68276208358dae7f074f379fd63a08cdfd935b3ba22180d3031827f171"
+      },
+      "passed": true
+    },
+    {
+      "case": "invalid_calendar_day",
+      "expected": "invalid_query",
+      "expected_version": null,
+      "actual": {
+        "status": "invalid_query"
+      },
+      "passed": true
+    },
+    {
+      "case": "malformed_source_date",
+      "expected": "malformed_record",
+      "expected_version": null,
+      "actual": {
+        "status": "malformed_record"
+      },
+      "passed": true
+    },
+    {
+      "case": "duplicate_key",
+      "expected": "duplicate_version",
+      "expected_version": null,
+      "actual": {
+        "status": "duplicate_version"
+      },
+      "passed": true
+    },
+    {
+      "case": "ambiguous_effective_day",
+      "expected": "ambiguous_effective_date",
+      "expected_version": null,
+      "actual": {
+        "status": "ambiguous_effective_date"
+      },
+      "passed": true
+    },
+    {
+      "case": "tamper",
+      "expected": "unverified_record",
+      "expected_version": null,
+      "actual": {
+        "status": "unverified_record"
+      },
+      "passed": true
+    },
+    {
+      "case": "inactive_version",
+      "expected": "nonactive_version",
+      "expected_version": 3,
+      "actual": {
+        "status": "nonactive_version",
+        "version": 3
+      },
+      "passed": true
+    }
+  ]
+}
