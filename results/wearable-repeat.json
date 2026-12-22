@@ -1,0 +1,568 @@
+{
+  "scope": "Synthetic held-out activity windows; repeated masks on same 300 windows, not 1500 independent people or windows. Threshold sensitivity is descriptive, not tuning or clinical validation.",
+  "seed_list": [
+    73,
+    74,
+    75,
+    76,
+    77
+  ],
+  "thresholds": [
+    0.5,
+    0.7,
+    0.9
+  ],
+  "rows": [
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 73,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 73,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 73,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 74,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 74,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 74,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 75,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 75,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 75,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 76,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 76,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 76,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 77,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 77,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "seed": 77,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 300,
+      "edge_correct": 300
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 73,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 168,
+      "edge_correct": 261
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 73,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 168,
+      "edge_correct": 261
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 73,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 54,
+      "raw_correct": 29,
+      "edge_correct": 49
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 74,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 165,
+      "edge_correct": 255
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 74,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 165,
+      "edge_correct": 255
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 74,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 64,
+      "raw_correct": 31,
+      "edge_correct": 51
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 75,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 168,
+      "edge_correct": 260
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 75,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 298,
+      "raw_correct": 167,
+      "edge_correct": 258
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 75,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 56,
+      "raw_correct": 30,
+      "edge_correct": 45
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 76,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 165,
+      "edge_correct": 264
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 76,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 165,
+      "edge_correct": 264
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 76,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 51,
+      "raw_correct": 30,
+      "edge_correct": 41
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 77,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 165,
+      "edge_correct": 263
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 77,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 165,
+      "edge_correct": 263
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "seed": 77,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 40,
+      "raw_correct": 24,
+      "edge_correct": 30
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 73,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 297,
+      "raw_correct": 152,
+      "edge_correct": 153
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 73,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 71,
+      "raw_correct": 39,
+      "edge_correct": 39
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 73,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 0,
+      "raw_correct": 0,
+      "edge_correct": 0
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 74,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 299,
+      "raw_correct": 153,
+      "edge_correct": 154
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 74,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 86,
+      "raw_correct": 44,
+      "edge_correct": 44
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 74,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 1,
+      "raw_correct": 1,
+      "edge_correct": 1
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 75,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 297,
+      "raw_correct": 150,
+      "edge_correct": 152
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 75,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 73,
+      "raw_correct": 38,
+      "edge_correct": 38
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 75,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 0,
+      "raw_correct": 0,
+      "edge_correct": 0
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 76,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 300,
+      "raw_correct": 153,
+      "edge_correct": 154
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 76,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 82,
+      "raw_correct": 38,
+      "edge_correct": 38
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 76,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 0,
+      "raw_correct": 0,
+      "edge_correct": 0
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 77,
+      "threshold": 0.5,
+      "offered": 300,
+      "accepted": 295,
+      "raw_correct": 150,
+      "edge_correct": 151
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 77,
+      "threshold": 0.7,
+      "offered": 300,
+      "accepted": 74,
+      "raw_correct": 30,
+      "edge_correct": 30
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "seed": 77,
+      "threshold": 0.9,
+      "offered": 300,
+      "accepted": 0,
+      "raw_correct": 0,
+      "edge_correct": 0
+    }
+  ],
+  "summary": [
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "threshold": 0.5,
+      "offered": 1500,
+      "accepted": 1500,
+      "coverage": 1.0,
+      "raw_accuracy_accepted": 1.0,
+      "edge_accuracy_accepted": 1.0,
+      "edge_correct_per_offered": 1.0
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "threshold": 0.7,
+      "offered": 1500,
+      "accepted": 1500,
+      "coverage": 1.0,
+      "raw_accuracy_accepted": 1.0,
+      "edge_accuracy_accepted": 1.0,
+      "edge_correct_per_offered": 1.0
+    },
+    {
+      "dropout": 0.0,
+      "motion_offset": 0.0,
+      "threshold": 0.9,
+      "offered": 1500,
+      "accepted": 1500,
+      "coverage": 1.0,
+      "raw_accuracy_accepted": 1.0,
+      "edge_accuracy_accepted": 1.0,
+      "edge_correct_per_offered": 1.0
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "threshold": 0.5,
+      "offered": 1500,
+      "accepted": 1500,
+      "coverage": 1.0,
+      "raw_accuracy_accepted": 0.554,
+      "edge_accuracy_accepted": 0.8686666666666667,
+      "edge_correct_per_offered": 0.8686666666666667
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "threshold": 0.7,
+      "offered": 1500,
+      "accepted": 1498,
+      "coverage": 0.9986666666666667,
+      "raw_accuracy_accepted": 0.5540720961281709,
+      "edge_accuracy_accepted": 0.8684913217623498,
+      "edge_correct_per_offered": 0.8673333333333333
+    },
+    {
+      "dropout": 0.15,
+      "motion_offset": 0.15,
+      "threshold": 0.9,
+      "offered": 1500,
+      "accepted": 265,
+      "coverage": 0.17666666666666667,
+      "raw_accuracy_accepted": 0.5433962264150943,
+      "edge_accuracy_accepted": 0.8150943396226416,
+      "edge_correct_per_offered": 0.144
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "threshold": 0.5,
+      "offered": 1500,
+      "accepted": 1488,
+      "coverage": 0.992,
+      "raw_accuracy_accepted": 0.5094086021505376,
+      "edge_accuracy_accepted": 0.5134408602150538,
+      "edge_correct_per_offered": 0.5093333333333333
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "threshold": 0.7,
+      "offered": 1500,
+      "accepted": 386,
+      "coverage": 0.25733333333333336,
+      "raw_accuracy_accepted": 0.4896373056994819,
+      "edge_accuracy_accepted": 0.4896373056994819,
+      "edge_correct_per_offered": 0.126
+    },
+    {
+      "dropout": 0.35,
+      "motion_offset": 0.3,
+      "threshold": 0.9,
+      "offered": 1500,
+      "accepted": 1,
+      "coverage": 0.0006666666666666666,
+      "raw_accuracy_accepted": 1.0,
+      "edge_accuracy_accepted": 1.0,
+      "edge_correct_per_offered": 0.0006666666666666666
+    }
+  ]
+}
